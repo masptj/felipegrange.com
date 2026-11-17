@@ -156,6 +156,24 @@ a{color:inherit}
 .btn.outline:hover{border-color:var(--ouro2);color:var(--ouro2);box-shadow:0 0 20px #d4a94a28}
 .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 .hero .btn{font-size:16.5px;padding:14px 28px}
+.quem-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.social-footer{display:flex;justify-content:center;margin:14px 0}
+.social-link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 16px;
+  border-radius:999px;
+  border:1px solid #d4a94a55;
+  background:#d4a94a12;
+  color:var(--ouro2);
+  font-weight:600;
+  font-size:13.5px;
+  text-decoration:none;
+  transition:border-color .2s,background .2s,transform .15s;
+}
+.social-link:hover{border-color:var(--ouro);background:#d4a94a24;transform:translateY(-2px);text-decoration:none}
+:where(a:any-link,button):focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
 
 /* FAIXA */
 .faixa{background:linear-gradient(90deg,var(--ouro3),var(--ouro),var(--ouro3));color:#141005;overflow:hidden;white-space:nowrap;border-block:1px solid #f0d79155}
@@ -409,6 +427,13 @@ footer a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+  </symbol>
+</svg>
 <main>
   <!-- HERO -->
   <section class="hero">
@@ -439,6 +464,10 @@ footer a:hover{text-decoration:underline}
       <div class="hero-actions">
         <button type="button" class="btn ouro" data-assunto="Investimentos e Parcerias nos EUA">Quero falar sobre investimentos e parcerias</button>
         <a class="btn outline" href="#negocios">Conhecer os negócios</a>
+        <a class="btn outline" href="https://www.instagram.com/felipegrange/" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+          @felipegrange no Instagram
+        </a>
       </div>
     </div>
   </section>
@@ -544,7 +573,13 @@ footer a:hover{text-decoration:underline}
           <cite>— Felipe Grange · Destaque CEO Magazine (Edição Especial EUA)</cite>
         </div>
 
-        <button type="button" class="btn ouro" data-assunto="Contato Executivo — Felipe Grange">Entrar em contato direto</button>
+        <div class="quem-actions">
+          <button type="button" class="btn ouro" data-assunto="Contato Executivo — Felipe Grange">Entrar em contato direto</button>
+          <a class="btn outline" href="https://www.instagram.com/felipegrange/" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+            @felipegrange no Instagram
+          </a>
+        </div>
       </div>
     </section>
 
@@ -650,6 +685,12 @@ footer a:hover{text-decoration:underline}
   <div><b>Felipe Grange</b> · Empresário, Investidor e Gerador de Oportunidades</div>
   <div style="margin-top:4px">Grange Homes · Kelly's Cleaning Pro · Grange Premier Transports · FG Auto &amp; Truck Center</div>
   <div style="margin-top:4px">Operações e Negócios nos Estados Unidos (USA)</div>
+  <div class="social-footer">
+    <a class="social-link" href="https://www.instagram.com/felipegrange/" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+      @felipegrange no Instagram
+    </a>
+  </div>
   <div style="margin-top:10px">© <span id="ano">2026</span> Felipe Grange. Todos os direitos reservados.</div>
 </footer>
 
