@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felipe Grange — Empresário, Investidor e Gerador de Oportunidades nos EUA</title>
+<meta name="description" content="Da visão brasileira ao sucesso nos EUA. Conheça a trajetória de Felipe Grange e os negócios administrados nos Estados Unidos: Grange Homes, Kelly's Cleaning Pro, Grange Premier Transports e FG Auto &amp; Truck Center.">
+<meta property="og:title" content="Felipe Grange — Empresário, Investidor e Gerador de Oportunidades">
+<meta property="og:description" content="Uma história de superação, trabalho e expansão de negócios que impactam pessoas e comunidades nos Estados Unidos.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link href="fonts/montserrat.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f0f;
+  --bg2:#161616;
+  --card:#121212;
+  --linha:#262626;
+  --ouro:#d4a94a;
+  --ouro2:#f0d791;
+  --ouro3:#a8812f;
+  --txt:#f2f2f2;
+  --sub:#bdbdbd;
+  --verde:#1fc157;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* quadriculado sutil do fundo (igual à referência LB Marketplace) */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:56px 56px}
+main,footer{position:relative;z-index:1}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1100px,100% - 32px);margin:0 auto}
+
+/* HERO */
+.hero{
+  position:relative;
+  min-height:620px;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:56px 16px 72px;
+  overflow:hidden;
+  background:radial-gradient(60% 70% at 50% 35%,#d4a94a33 0%,#d4a94a0d 45%,transparent 70%),linear-gradient(180deg,#0b0b0b,#121212);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  top:-20%;
+  width:460px;
+  height:120%;
+  transform:translateX(-50%);
+  background:linear-gradient(180deg,#f0d79122,#d4a94a00);
+  filter:blur(30px);
+  pointer-events:none;
+}
+.hero-in{position:relative;z-index:1;max-width:860px}
+.hero .logo{width:min(360px,82vw);margin:0 auto 24px}
+
+.hero-profile{
+  position:relative;
+  width:156px;
+  height:156px;
+  margin:0 auto 20px;
+  border-radius:50%;
+  padding:4px;
+  background:linear-gradient(135deg,var(--ouro2),var(--ouro),var(--ouro3));
+  box-shadow:0 16px 44px #000b,0 0 32px #d4a94a38;
+}
+.hero-profile img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #0d0d0d;
+}
+.hero-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  color:var(--ouro2);
+  border:1px solid #d4a94a66;
+  background:#d4a94a14;
+  border-radius:999px;
+  padding:6px 16px;
+  margin-bottom:16px;
+}
+.hero h1{font-size:clamp(30px,5.2vw,54px);font-weight:700;line-height:1.08;letter-spacing:-.5px}
+.hero h1 b{font-weight:800;background:linear-gradient(90deg,var(--ouro2),var(--ouro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub-role{
+  margin-top:12px;
+  font-size:clamp(13px,1.6vw,15px);
+  font-weight:700;
+  letter-spacing:2.2px;
+  text-transform:uppercase;
+  color:var(--ouro2);
+}
+.hero p{color:var(--sub);font-size:clamp(15px,1.8vw,18px);margin:16px auto 0;max-width:680px}
+.mps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px 0 0}
+.mps a,.mps span{
+  border:1px solid #ffffff1f;
+  background:#ffffff08;
+  border-radius:999px;
+  padding:7px 15px;
+  font-size:13px;
+  font-weight:600;
+  color:#e8e8e8;
+  text-decoration:none;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.mps a:hover{border-color:var(--ouro);color:var(--ouro2);background:#d4a94a15}
+.numeros{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.numeros div{min-width:130px}
+.numeros b{display:block;font-size:28px;font-weight:800;color:var(--ouro2)}
+.numeros small{color:var(--sub);font-size:12.5px}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:var(--verde);
+  color:#062b13;
+  font-weight:700;
+  font-size:16px;
+  text-decoration:none;
+  padding:12px 24px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-family:inherit;
+  box-shadow:0 0 22px #1fc15740;
+  transition:transform .15s,box-shadow .15s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px #1fc15770}
+.btn.ouro{
+  background:linear-gradient(180deg,var(--ouro2),var(--ouro));
+  color:#1b1405;
+  box-shadow:0 0 22px #d4a94a40;
+}
+.btn.ouro:hover{box-shadow:0 0 32px #d4a94a75}
+.btn.outline{
+  background:#ffffff08;
+  color:var(--txt);
+  border:1px solid #d4a94a66;
+  box-shadow:none;
+}
+.btn.outline:hover{border-color:var(--ouro2);color:var(--ouro2);box-shadow:0 0 20px #d4a94a28}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hero .btn{font-size:16.5px;padding:14px 28px}
+
+/* FAIXA */
+.faixa{background:linear-gradient(90deg,var(--ouro3),var(--ouro),var(--ouro3));color:#141005;overflow:hidden;white-space:nowrap;border-block:1px solid #f0d79155}
+.faixa-in{display:inline-flex;gap:0;animation:rolar 42s linear infinite;padding:9px 0;font-weight:800;font-size:14px;letter-spacing:1.4px}
+.faixa-in span{padding:0 14px}
+@keyframes rolar{to{transform:translateX(-50%)}}
+
+/* TÍTULOS */
+.tit{text-align:center;font-size:clamp(24px,3.4vw,34px);font-weight:500;margin:72px 0 34px}
+.tit b{font-weight:800;background:linear-gradient(90deg,var(--ouro2),var(--ouro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tit-sub{text-align:center;color:var(--sub);max-width:660px;margin:-20px auto 38px;font-size:15.5px}
+
+/* CARDS */
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid #ffffff10}
+.card .tx h3{font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1.12}
+.card .tx p{color:#dcdcdc;font-size:15.5px;margin:12px 0 20px;max-width:480px}
+.card-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;list-style:none}
+.card-tags li{font-size:12px;font-weight:600;color:#e4e4e4;background:#ffffff09;border:1px solid #ffffff17;padding:5px 11px;border-radius:999px}
+.grande{
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  align-items:center;
+  gap:28px;
+  padding:36px 40px;
+  margin-bottom:28px;
+  background:radial-gradient(70% 90% at 85% 50%,var(--glow,#d4a94a2a),transparent 70%),linear-gradient(180deg,#111,#0a0a0a);
+  border-bottom:2px solid var(--borda,var(--ouro));
+}
+.grande.inv{grid-template-columns:.92fr 1.08fr}
+.grande.inv .img{order:-1}
+.grande .img{display:grid;place-items:center}
+.grande .img img{
+  width:100%;
+  max-width:360px;
+  max-height:340px;
+  object-fit:cover;
+  border-radius:16px;
+  border:1px solid #d4a94a44;
+  box-shadow:0 20px 45px #000a;
+}
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:28px}
+.vert{
+  display:flex;
+  flex-direction:column;
+  padding:28px 28px 32px;
+  background:linear-gradient(180deg,#141414 0%,var(--fundo,#1a1206) 100%);
+  border-bottom:2px solid var(--borda,var(--ouro));
+}
+.vert .img{height:260px;display:grid;place-items:center;margin-bottom:18px}
+.vert .img img{
+  max-height:250px;
+  width:auto;
+  object-fit:contain;
+  border-radius:14px;
+  border:1px solid #d4a94a3d;
+  filter:drop-shadow(0 18px 30px #0008);
+}
+.vert h3{font-size:clamp(22px,2.5vw,29px)!important}
+.vert .btn{align-self:flex-start;margin-top:auto}
+.selo{
+  display:inline-block;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:.8px;
+  text-transform:uppercase;
+  color:var(--ouro2);
+  border:1px solid #d4a94a55;
+  background:#d4a94a12;
+  border-radius:999px;
+  padding:4px 12px;
+  margin-bottom:12px;
+}
+
+/* CITAÇÃO DESTAQUE */
+.quote-box{
+  position:relative;
+  margin:22px 0;
+  padding:18px 22px;
+  border-left:3px solid var(--ouro);
+  background:linear-gradient(90deg,#d4a94a17,transparent);
+  border-radius:0 12px 12px 0;
+}
+.quote-box blockquote{
+  font-size:15.5px;
+  font-style:italic;
+  font-weight:600;
+  color:#f7e7b4;
+  line-height:1.45;
+}
+.quote-box cite{
+  display:block;
+  margin-top:8px;
+  font-size:12px;
+  font-style:normal;
+  font-weight:700;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--ouro);
+}
+
+/* QUEM SOMOS / BIO EXECUTIVA */
+.quem{display:grid;grid-template-columns:.88fr 1.12fr;gap:52px;align-items:center;margin-top:90px}
+.quem .foto{
+  border-radius:26px;
+  overflow:hidden;
+  border:1px solid #d4a94a44;
+  box-shadow:0 30px 60px #000b;
+  background:#0a0a0a;
+}
+.quem .foto img{width:100%;height:auto;display:block}
+.quem h2{font-size:clamp(30px,4vw,44px);font-weight:700;line-height:1.1;margin-bottom:8px}
+.quem .cargo{color:var(--ouro2);font-size:14px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:18px}
+.quem p{color:#d6d6d6;margin-bottom:14px;font-size:15.5px}
+
+/* PILARES E PORTFÓLIO (GRID 4 COLUNAS DA REFERÊNCIA) */
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.pessoa{
+  text-align:center;
+  background:linear-gradient(180deg,#161616,#101010);
+  border:1px solid #ffffff10;
+  border-bottom:2px solid #d4a94a66;
+  border-radius:18px;
+  padding:24px 16px 20px;
+  transition:transform .2s,border-color .2s;
+}
+.pessoa:hover{transform:translateY(-4px);border-color:var(--ouro)}
+.pessoa .icone-circulo{
+  width:84px;
+  height:84px;
+  border-radius:50%;
+  margin:0 auto 14px;
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle at 30% 30%,#2a200d,#0e0b05);
+  border:2px solid var(--ouro);
+  box-shadow:0 0 0 5px #d4a94a1c;
+  color:var(--ouro2);
+}
+.pessoa .icone-circulo svg{width:38px;height:38px}
+.pessoa img{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  object-fit:cover;
+  margin:0 auto 12px;
+  border:2px solid var(--ouro);
+  box-shadow:0 0 0 5px #d4a94a1c;
+}
+.pessoa b{display:block;font-size:16.5px;margin-bottom:2px}
+.pessoa small{color:var(--ouro2);font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.pessoa p{color:var(--sub);font-size:12.5px;margin-top:8px;line-height:1.45}
+
+/* CARROSSEL */
+.carrossel{position:relative;margin-top:86px}
+.trilho{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:8px 16px;justify-content:center}
+.trilho::-webkit-scrollbar{display:none}
+.trilho .item-card{
+  flex:0 0 auto;
+  width:min(270px,76vw);
+  border-radius:16px;
+  overflow:hidden;
+  scroll-snap-align:center;
+  border:1px solid #d4a94a38;
+  background:#111;
+  box-shadow:0 16px 36px #0009;
+  transition:transform .2s,border-color .2s;
+}
+.trilho .item-card:hover{transform:translateY(-4px);border-color:var(--ouro)}
+.trilho .item-card img{width:100%;aspect-ratio:252/375;object-fit:cover}
+.setas{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.setas button{width:42px;height:42px;border-radius:50%;border:1px solid #ffffff2a;background:#ffffff0a;color:#fff;font-size:20px;cursor:pointer;transition:border-color .15s,color .15s}
+.setas button:hover{border-color:var(--ouro);color:var(--ouro2)}
+
+/* MODAL DE CONTATO EXECUTIVO */
+dialog.modal{
+  margin:auto;
+  width:min(520px,calc(100% - 28px));
+  background:linear-gradient(180deg,#171717,#0e0e0e);
+  color:var(--txt);
+  border:1px solid #d4a94a66;
+  border-radius:22px;
+  padding:28px;
+  box-shadow:0 30px 80px #000e;
+}
+dialog.modal:modal{
+  overscroll-behavior:contain;
+}
+dialog.modal::backdrop{
+  background:rgba(0,0,0,.78);
+  backdrop-filter:blur(5px);
+  overflow:hidden;
+  overscroll-behavior:contain;
+}
+.modal-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
+.modal-top h3{font-size:22px;font-weight:700}
+.modal-close{
+  background:#ffffff10;
+  border:1px solid #ffffff22;
+  color:#fff;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  font-size:18px;
+  cursor:pointer;
+}
+.modal-close:hover{border-color:var(--ouro);color:var(--ouro2)}
+.form-row{margin-bottom:14px;text-align:left}
+.form-row label{display:block;font-size:12.5px;font-weight:600;color:var(--ouro2);margin-bottom:5px}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;
+  padding:11px 13px;
+  border-radius:8px;
+  border:1px solid #ffffff24;
+  background:#0a0a0a;
+  color:var(--txt);
+  font-family:inherit;
+  font-size:14.5px;
+}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--ouro)}
+.modal .btn{width:100%;margin-top:6px;padding:14px}
+
+footer{margin-top:90px;border-top:1px solid #d4a94a55;padding:36px 16px 44px;text-align:center;color:#a9a9a9;font-size:13px}
+footer .logo-footer{width:230px;margin:0 auto 14px}
+footer a{color:var(--ouro2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+.fade{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.fade.on{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .grande,.grande.inv{grid-template-columns:1fr;padding:28px 22px;text-align:left}
+  .grande.inv .img{order:0}
+  .grande .img img{max-height:280px}
+  .duplo{grid-template-columns:1fr}
+  .quem{grid-template-columns:1fr;gap:28px}
+  .quem .foto{max-width:400px;margin:0 auto}
+  .time{grid-template-columns:repeat(2,1fr)}
+  .trilho{justify-content:flex-start}
+  .hero{min-height:auto}
+  .numeros{gap:12px}
+  .numeros div{min-width:0;flex:1 1 40%}
+  .numeros b{font-size:24px}
+}
+@media (max-width:480px){
+  .time{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .faixa-in{animation:none}
+  .fade{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-in">
+      <img class="logo" src="img/logo.svg" alt="Felipe Grange — Empresário, Investidor e Gerador de Oportunidades" width="360" height="64">
+      <div class="hero-profile">
+        <img src="img/felipe-avatar.webp" alt="Retrato de Felipe Grange" width="440" height="440" fetchpriority="high">
+      </div>
+      <div class="hero-badge">✦ Capa CEO Magazine · Edição Especial Estados Unidos</div>
+      <h1>Da visão brasileira ao <b>sucesso nos EUA</b></h1>
+      <div class="sub-role">Empresário, Investidor e Gerador de Oportunidades</div>
+      <p>Uma história de superação, trabalho duro, disciplina e fé que transformaram sonhos em grandes conquistas e em um ecossistema sólido de negócios que impactam pessoas e comunidades nos Estados Unidos.</p>
+
+      <div class="mps">
+        <a href="#grange-homes">Grange Homes</a>
+        <a href="#kellys-cleaning">Kelly's Cleaning Pro</a>
+        <a href="#grange-transports">Grange Premier Transports</a>
+        <a href="#fg-auto">FG Auto &amp; Truck Center</a>
+      </div>
+
+      <div class="numeros">
+        <div><b>4</b><small>empresas nos EUA</small></div>
+        <div><b>3</b><small>pilares de impacto</small></div>
+        <div><b>Nacional</b><small>alcance nos Estados Unidos</small></div>
+        <div><b>100%</b><small>disciplina e propósito</small></div>
+      </div>
+
+      <div class="hero-actions">
+        <button type="button" class="btn ouro" data-assunto="Investimentos e Parcerias nos EUA">Quero falar sobre investimentos e parcerias</button>
+        <a class="btn outline" href="#negocios">Conhecer os negócios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA ROLANTE -->
+  <div class="faixa" aria-hidden="true"><div class="faixa-in" id="faixa"></div></div>
+
+  <!-- NEGÓCIOS ADMINISTRADOS -->
+  <div class="wrap" id="negocios">
+    <h2 class="tit fade">Negócios administrados por <b>Felipe Grange</b></h2>
+    <p class="tit-sub fade">Empresas sólidas nos Estados Unidos com foco em excelência operacional, segurança, rentabilidade e visão de longo prazo.</p>
+
+    <!-- 1. GRANGE HOMES -->
+    <article class="card grande fade" id="grange-homes" style="--glow:#d4a94a33;--borda:var(--ouro)">
+      <div class="tx">
+        <span class="selo">Property Management · Real Estate</span>
+        <h3>Grange Homes</h3>
+        <p>Gestão de imóveis com excelência, segurança e máxima rentabilidade nos Estados Unidos. Soluções completas para proprietários e investidores que buscam valorização patrimonial e tranquilidade na operação imobiliária.</p>
+        <ul class="card-tags">
+          <li>Gestão de Propriedades</li>
+          <li>Máxima Rentabilidade</li>
+          <li>Segurança Patrimonial</li>
+        </ul>
+        <button type="button" class="btn ouro" data-assunto="Grange Homes — Property Management">Falar com a Grange Homes</button>
+      </div>
+      <div class="img">
+        <img src="img/grange-homes.webp" alt="Grange Homes Property Management — Gestão de imóveis com excelência, segurança e máxima rentabilidade" width="256" height="244" loading="lazy">
+      </div>
+    </article>
+
+    <!-- 2. GRANGE PREMIER TRANSPORTS -->
+    <article class="card grande inv fade" id="grange-transports" style="--glow:#d4a94a28;--borda:var(--ouro2)">
+      <div class="tx">
+        <span class="selo">Logística &amp; Transporte Nacional</span>
+        <h3>Grange Premier Transports</h3>
+        <p>Transporte de veículos com segurança, pontualidade e alcance em todo o país. Operação estruturada nos Estados Unidos para garantir que cada veículo chegue ao destino com proteção total e cumprimento rigoroso de prazos.</p>
+        <ul class="card-tags">
+          <li>Alcance em todo os EUA</li>
+          <li>Frota Especializada</li>
+          <li>Segurança &amp; Pontualidade</li>
+        </ul>
+        <button type="button" class="btn ouro" data-assunto="Grange Premier Transports — Transporte de Veículos">Solicitar transporte de veículos</button>
+      </div>
+      <div class="img">
+        <img src="img/grange-transports.webp" alt="Grange Premier Transports — Transporte de veículos nos Estados Unidos" width="264" height="244" loading="lazy">
+      </div>
+    </article>
+
+    <!-- 3 & 4. KELLY'S CLEANING PRO + FG AUTO & TRUCK CENTER -->
+    <div class="duplo">
+      <article class="card vert fade" id="kellys-cleaning" style="--fundo:#1f1707;--borda:var(--ouro)">
+        <div class="img">
+          <img src="img/kellys-cleaning.webp" alt="Kelly's Cleaning Pro — Commercial &amp; Residential" width="256" height="244" loading="lazy">
+        </div>
+        <div class="tx">
+          <span class="selo">Commercial &amp; Residential</span>
+          <h3>Kelly's Cleaning Pro</h3>
+          <p>Serviços de limpeza profissional para empresas, escritórios e propriedades residenciais nos Estados Unidos, com equipe treinada, alto padrão de higienização e confiabilidade.</p>
+        </div>
+        <button type="button" class="btn ouro" data-assunto="Kelly's Cleaning Pro — Commercial &amp; Residential">Solicitar orçamento de limpeza</button>
+      </article>
+
+      <article class="card vert fade" id="fg-auto" style="--fundo:#1a1306;--borda:var(--ouro2)">
+        <div class="img">
+          <img src="img/fg-auto.webp" alt="FG Auto &amp; Truck Center — Oficina Especializada" width="243" height="244" loading="lazy">
+        </div>
+        <div class="tx">
+          <span class="selo">Automotive &amp; Truck Service</span>
+          <h3>FG Auto &amp; Truck Center</h3>
+          <p>Oficina especializada em manutenção, reparos e serviços automotivos de alta qualidade para automóveis, SUVs e caminhonetes, unindo tecnologia diagnóstica e atendimento de confiança.</p>
+        </div>
+        <button type="button" class="btn ouro" data-assunto="FG Auto &amp; Truck Center — Serviços Automotivos">Agendar atendimento automotivo</button>
+      </article>
+    </div>
+
+    <!-- CARD GRANDE: INVESTIMENTOS E PARCERIAS -->
+    <article class="card grande fade" style="--glow:#1fc1572e;--borda:var(--verde)">
+      <div class="tx">
+        <span class="selo">Novos Negócios · Estados Unidos</span>
+        <h3>Investimentos e Parcerias nos EUA</h3>
+        <p>Conectando pessoas e investidores a oportunidades reais de negócio nos Estados Unidos. Expanda seu patrimônio ou estruture parcerias estratégicas ao lado de quem conhece o mercado americano na prática.</p>
+        <button type="button" class="btn" data-assunto="Oportunidades de Investimento e Parceria nos EUA">Conectar com Felipe Grange</button>
+      </div>
+      <div class="img">
+        <img src="img/felipe-avatar.webp" alt="Felipe Grange — Investimentos e Parcerias nos Estados Unidos" width="440" height="440" loading="lazy">
+      </div>
+    </article>
+
+    <!-- QUEM É FELIPE GRANGE -->
+    <section class="quem fade" id="trajetoria">
+      <div class="foto">
+        <img src="img/ceo-magazine.webp" alt="Capa da CEO Magazine — Edição Especial Estados Unidos (Março 2025) com Felipe Grange" width="1080" height="1456" loading="lazy">
+      </div>
+      <div>
+        <span class="selo">Trajetória &amp; Liderança</span>
+        <h2>Felipe Grange</h2>
+        <div class="cargo">Empresário, Investidor e Gerador de Oportunidades</div>
+        <p><b>Da visão brasileira ao sucesso nos EUA:</b> trabalho duro, disciplina e fé transformaram sonhos em grandes conquistas. A jornada de Felipe Grange nos Estados Unidos é marcada pela construção de negócios reais que geram valor contínuo para clientes, parceiros e toda a comunidade.</p>
+        <p>À frente da <b>Grange Homes Property Management</b>, <b>Kelly's Cleaning Pro</b>, <b>Grange Premier Transports</b> e <b>FG Auto &amp; Truck Center</b>, consolida uma atuação multifacetada nos setores imobiliário, limpeza comercial e residencial, logística de veículos e manutenção automotiva.</p>
+
+        <div class="quote-box">
+          <blockquote>“Sempre acreditei que grandes resultados vêm de pessoas, disciplina e propósito.”</blockquote>
+          <cite>— Felipe Grange · Destaque CEO Magazine (Edição Especial EUA)</cite>
+        </div>
+
+        <button type="button" class="btn ouro" data-assunto="Contato Executivo — Felipe Grange">Entrar em contato direto</button>
+      </div>
+    </section>
+
+    <!-- PILARES EXECUTIVOS (BASEADOS NA CAPA CEO MAGAZINE) -->
+    <div class="time">
+      <div class="pessoa fade">
+        <div class="icone-circulo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2z"></path><path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7"></path><path d="M 7 17h.01"></path><path d="m14.5 9.5 5-5"></path><path d="M15 4h5v5"></path></svg>
+        </div>
+        <b>Investimentos e Parcerias</b>
+        <small>Oportunidades Reais</small>
+        <p>Conectando pessoas a oportunidades reais de negócio nos Estados Unidos.</p>
+      </div>
+
+      <div class="pessoa fade">
+        <div class="icone-circulo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="m19 9-5 5-4-4-3 3"></path><path d="M15 9h4v4"></path></svg>
+        </div>
+        <b>Gestão e Crescimento</b>
+        <small>Visão de Longo Prazo</small>
+        <p>Empresas sólidas, foco em resultados consistentes e expansão estruturada.</p>
+      </div>
+
+      <div class="pessoa fade">
+        <div class="icone-circulo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <b>Geração de Empregos</b>
+        <small>Impacto na Comunidade</small>
+        <p>Valorizando pessoas e contribuindo para o desenvolvimento da comunidade.</p>
+      </div>
+
+      <div class="pessoa fade">
+        <div class="icone-circulo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        </div>
+        <b>Disciplina e Propósito</b>
+        <small>Liderança &amp; Fé</small>
+        <p>Trabalho duro, disciplina e fé transformando visão em conquistas nos EUA.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARROSSEL / VITRINE DAS EMPRESAS -->
+  <section class="carrossel fade">
+    <h2 class="tit" style="margin-top:0">Ecossistema de <b>empresas nos EUA</b></h2>
+    <div class="trilho" id="t1">
+      <div class="item-card">
+        <img src="img/card-grange-homes.webp" alt="Grange Homes — Property Management: Gestão de imóveis com excelência, segurança e máxima rentabilidade" width="256" height="375" loading="lazy">
+      </div>
+      <div class="item-card">
+        <img src="img/card-kellys-cleaning.webp" alt="Kelly's Cleaning Pro — Commercial &amp; Residential: Serviços de limpeza profissional para empresas, escritórios e propriedades" width="256" height="375" loading="lazy">
+      </div>
+      <div class="item-card">
+        <img src="img/card-grange-transports.webp" alt="Grange Premier Transports: Transporte de veículos com segurança, pontualidade e alcance em todo o país" width="264" height="375" loading="lazy">
+      </div>
+      <div class="item-card">
+        <img src="img/card-fg-auto.webp" alt="FG Auto &amp; Truck Center: Oficina especializada em manutenção, reparos e serviços automotivos de alta qualidade" width="243" height="375" loading="lazy">
+      </div>
+    </div>
+    <div class="setas">
+      <button type="button" aria-label="Anterior" data-t="t1" data-d="-1">‹</button>
+      <button type="button" aria-label="Próximo" data-t="t1" data-d="1">›</button>
+    </div>
+  </section>
+</main>
+
+<!-- MODAL DE CONTATO -->
+<dialog class="modal" id="modal-contato" closedby="any" aria-labelledby="modal-titulo">
+  <div class="modal-top">
+    <div>
+      <span class="selo" style="margin-bottom:6px">Atendimento Executivo</span>
+      <h3 id="modal-titulo">Falar com o Grupo Felipe Grange</h3>
+    </div>
+    <button type="button" class="modal-close" id="fechar-modal" aria-label="Fechar janela">×</button>
+  </div>
+  <form id="form-contato">
+    <div class="form-row">
+      <label for="c-nome">Seu nome</label>
+      <input type="text" id="c-nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" autofocus required>
+    </div>
+    <div class="form-row">
+      <label for="c-empresa">Negócio ou assunto de interesse</label>
+      <select id="c-empresa" name="assunto">
+        <option value="Investimentos e Parcerias nos EUA">Investimentos e Parcerias nos EUA</option>
+        <option value="Grange Homes — Property Management">Grange Homes — Property Management</option>
+        <option value="Kelly's Cleaning Pro — Commercial &amp; Residential">Kelly's Cleaning Pro — Commercial &amp; Residential</option>
+        <option value="Grange Premier Transports — Transporte de Veículos">Grange Premier Transports — Transporte de Veículos</option>
+        <option value="FG Auto &amp; Truck Center — Serviços Automotivos">FG Auto &amp; Truck Center — Serviços Automotivos</option>
+        <option value="Contato Executivo — Felipe Grange">Contato Executivo — Felipe Grange</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="c-msg">Mensagem</label>
+      <textarea id="c-msg" name="mensagem" rows="3" placeholder="Como podemos ajudar você ou sua empresa nos Estados Unidos?" required></textarea>
+    </div>
+    <button type="submit" class="btn ouro">Continuar Atendimento</button>
+  </form>
+</dialog>
+
+<footer>
+  <img class="logo-footer" src="img/logo.svg" alt="Felipe Grange" width="230" height="41" loading="lazy">
+  <div><b>Felipe Grange</b> · Empresário, Investidor e Gerador de Oportunidades</div>
+  <div style="margin-top:4px">Grange Homes · Kelly's Cleaning Pro · Grange Premier Transports · FG Auto &amp; Truck Center</div>
+  <div style="margin-top:4px">Operações e Negócios nos Estados Unidos (USA)</div>
+  <div style="margin-top:10px">© <span id="ano">2026</span> Felipe Grange. Todos os direitos reservados.</div>
+</footer>
+
+<script>
+const f = document.getElementById('faixa');
+const itens = [
+  'FELIPE GRANGE',
+  'GRANGE HOMES PROPERTY MANAGEMENT',
+  "KELLY'S CLEANING PRO",
+  'GRANGE PREMIER TRANSPORTS',
+  'FG AUTO & TRUCK CENTER',
+  'INVESTIMENTOS & PARCERIAS NOS EUA'
+];
+f.innerHTML = Array(6).fill(itens).flat().map(t => `<span>${t}</span><span>✦</span>`).join('');
+
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) {
+    e.target.classList.add('on');
+    io.unobserve(e.target);
+  }
+}), { threshold: .12 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+document.querySelectorAll('.setas button').forEach(b => {
+  b.addEventListener('click', () => {
+    const t = document.getElementById(b.dataset.t);
+    t.scrollBy({ left: Number(b.dataset.d) * (t.firstElementChild.offsetWidth + 20), behavior: 'smooth' });
+  });
+});
+
+// Modal de contato para os botões de ação
+const modal = document.getElementById('modal-contato');
+const selectAssunto = document.getElementById('c-empresa');
+document.querySelectorAll('[data-assunto]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const assunto = btn.getAttribute('data-assunto');
+    if (assunto && selectAssunto) {
+      for (const opt of selectAssunto.options) {
+        if (opt.value === assunto) {
+          selectAssunto.value = assunto;
+          break;
+        }
+      }
+    }
+    modal.showModal();
+  });
+});
+
+document.getElementById('fechar-modal').addEventListener('click', () => modal.close());
+
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  const outside = (e, dialog) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  modal.addEventListener('pointerdown', e => { pressedOutside = outside(e, modal); });
+  modal.addEventListener('pointerup', e => { if (pressedOutside && outside(e, modal)) modal.close(); });
+}
+
+document.getElementById('form-contato').addEventListener('submit', e => {
+  e.preventDefault();
+  const nome = document.getElementById('c-nome').value.trim();
+  const assunto = selectAssunto.value;
+  const msg = document.getElementById('c-msg').value.trim();
+  const texto = encodeURIComponent(`Olá! Meu nome é ${nome}.\nAssunto: ${assunto}\n\n${msg}`);
+  modal.close();
+  window.location.href = `mailto:contato@felipegrange.com.br?subject=${encodeURIComponent(assunto + ' — ' + nome)}&body=${texto}`;
+});
+</script>
+</body>
+</html>

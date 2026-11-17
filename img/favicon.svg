@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68" role="img" aria-label="FG — Felipe Grange">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5df9c"/>
+      <stop offset="50%" stop-color="#d4a94a"/>
+      <stop offset="100%" stop-color="#9e7624"/>
+    </linearGradient>
+    <linearGradient id="bgBadge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b1509"/>
+      <stop offset="100%" stop-color="#0b0905"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="62" height="62" rx="13" fill="url(#bgBadge)" stroke="url(#gold)" stroke-width="2.4"/>
+  <rect x="8.5" y="8.5" width="51" height="51" rx="9" fill="none" stroke="#d4a94a" stroke-opacity="0.55" stroke-width="1.1" stroke-dasharray="2.5 2.5"/>
+  <text x="34" y="44" text-anchor="middle" font-family="Montserrat, system-ui, sans-serif" font-weight="800" font-size="29" letter-spacing="-2.2" fill="url(#gold)">FG</text>
+</svg>
