@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://felipegrange.com/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/felipe-avatar.webp</image:loc>
+      <image:title>Felipe Grange — Empresário, Investidor e Gerador de Oportunidades nos EUA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/ceo-magazine.webp</image:loc>
+      <image:title>Capa da CEO Magazine — Edição Especial Estados Unidos com Felipe Grange</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/grange-homes.webp</image:loc>
+      <image:title>Grange Homes Property Management — Gestão de Imóveis nos EUA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/grange-transports.webp</image:loc>
+      <image:title>Grange Premier Transports — Transporte de Veículos nos EUA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/kellys-cleaning.webp</image:loc>
+      <image:title>Kelly's Cleaning Pro — Commercial &amp; Residential</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://felipegrange.com/img/fg-auto.webp</image:loc>
+      <image:title>FG Auto &amp; Truck Center — Oficina Especializada nos EUA</image:title>
+    </image:image>
+  </url>
+</urlset>
