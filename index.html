@@ -28,14 +28,101 @@
   --verde:#1fc157;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
 /* quadriculado sutil do fundo (igual à referência LB Marketplace) */
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:56px 56px}
 main,footer{position:relative;z-index:1}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{width:min(1100px,100% - 32px);margin:0 auto}
+
+/* HEADER / MENU */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:50;
+  container-type:scroll-state;
+  container-name:site-header;
+}
+.site-header-in{
+  background:rgba(13,13,13,.72);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid #ffffff10;
+  transition:background-color .25s,border-color .25s,box-shadow .25s;
+}
+@container site-header scroll-state(stuck: top){
+  .site-header-in{
+    background:rgba(11,11,11,.94);
+    border-bottom-color:#d4a94a44;
+    box-shadow:0 10px 30px #000a;
+  }
+}
+.site-header.is-stuck .site-header-in{
+  background:rgba(11,11,11,.94);
+  border-bottom-color:#d4a94a44;
+  box-shadow:0 10px 30px #000a;
+}
+.nav-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:66px;
+}
+.nav-brand{
+  display:inline-flex;
+  align-items:center;
+  flex-shrink:0;
+  text-decoration:none;
+}
+.nav-brand img{width:176px;height:auto}
+.nav-menu{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+.nav-list{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  list-style:none;
+}
+.nav-list a{
+  display:inline-flex;
+  align-items:center;
+  min-block-size:40px;
+  padding:6px 12px;
+  border-radius:999px;
+  font-size:13.5px;
+  font-weight:600;
+  color:#e4e4e4;
+  text-decoration:none;
+  transition:color .2s,background-color .2s;
+}
+.nav-list a:hover{
+  color:var(--ouro2);
+  background:#d4a94a16;
+}
+.nav-cta{
+  font-size:13px;
+  padding:9px 16px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+.nav-toggle{
+  display:none;
+  align-items:center;
+  justify-content:center;
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  border:1px solid #d4a94a55;
+  background:#ffffff08;
+  color:var(--ouro2);
+  cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--ouro2);background:#d4a94a18}
 
 /* HERO */
 .hero{
@@ -406,6 +493,28 @@ footer a:hover{text-decoration:underline}
 .fade.on{opacity:1;transform:none}
 
 @media (max-width:860px){
+  .nav-bar{position:relative}
+  .nav-toggle{display:inline-flex}
+  .nav-menu{
+    display:none;
+    position:absolute;
+    top:calc(100% + 8px);
+    left:0;
+    right:0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px;
+    padding:16px;
+    border-radius:16px;
+    background:#121212f7;
+    border:1px solid #d4a94a44;
+    box-shadow:0 20px 48px #000d;
+    backdrop-filter:blur(12px);
+  }
+  .nav-menu.is-open{display:flex}
+  .nav-list{flex-direction:column;align-items:stretch;gap:4px}
+  .nav-list a{width:100%;padding:10px 14px}
+  .nav-cta{width:100%}
   .grande,.grande.inv{grid-template-columns:1fr;padding:28px 22px;text-align:left}
   .grande.inv .img{order:0}
   .grande .img img{max-height:280px}
@@ -436,9 +545,38 @@ footer a:hover{text-decoration:underline}
     <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
   </symbol>
 </svg>
+<header class="site-header">
+  <div class="site-header-in">
+    <div class="wrap nav-bar">
+      <a class="nav-brand" href="#home" aria-label="Felipe Grange — Início">
+        <img src="img/logo.svg" alt="Felipe Grange" width="176" height="31">
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" x2="21" y1="6" y2="6"></line>
+          <line x1="3" x2="21" y1="12" y2="12"></line>
+          <line x1="3" x2="21" y1="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <nav aria-label="Principal">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#negocios">Negócios</a></li>
+            <li><a href="#investimentos">Investimentos</a></li>
+            <li><a href="#trajetoria">Trajetória</a></li>
+            <li><a href="#ecossistema">Ecossistema</a></li>
+            <li><a href="artigos.html">Artigos</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="btn ouro nav-cta" data-assunto="Contato Executivo — Felipe Grange">Contato</button>
+      </div>
+    </div>
+  </div>
+</header>
 <main>
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero" id="home">
     <div class="hero-in">
       <img class="logo" src="img/logo.svg" alt="Felipe Grange — Empresário, Investidor e Gerador de Oportunidades" width="360" height="64">
       <div class="hero-profile">
@@ -546,7 +684,7 @@ footer a:hover{text-decoration:underline}
     </div>
 
     <!-- CARD GRANDE: INVESTIMENTOS E PARCERIAS -->
-    <article class="card grande fade" style="--glow:#1fc1572e;--borda:var(--verde)">
+    <article class="card grande fade" id="investimentos" style="--glow:#1fc1572e;--borda:var(--verde)">
       <div class="tx">
         <span class="selo">Novos Negócios · Estados Unidos</span>
         <h3>Investimentos e Parcerias nos EUA</h3>
@@ -626,7 +764,7 @@ footer a:hover{text-decoration:underline}
   </div>
 
   <!-- CARROSSEL / VITRINE DAS EMPRESAS -->
-  <section class="carrossel fade">
+  <section class="carrossel fade" id="ecossistema">
     <h2 class="tit" style="margin-top:0">Ecossistema de <b>empresas nos EUA</b></h2>
     <div class="trilho" id="t1">
       <div class="item-card">
@@ -724,6 +862,39 @@ document.querySelectorAll('.setas button').forEach(b => {
     t.scrollBy({ left: Number(b.dataset.d) * (t.firstElementChild.offsetWidth + 20), behavior: 'smooth' });
   });
 });
+
+// Menu responsivo e estado sticky
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('nav-menu');
+if (navToggle && navMenu) {
+  const closeNav = () => {
+    navMenu.classList.remove('is-open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Abrir menu');
+  };
+  navToggle.addEventListener('click', () => {
+    const isOpen = navMenu.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+    navToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+  });
+  navMenu.querySelectorAll('a, button').forEach(item => item.addEventListener('click', closeNav));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  document.addEventListener('click', e => {
+    if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) closeNav();
+  });
+}
+
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader && !CSS.supports('container-type: scroll-state')) {
+  const sentinel = document.createElement('div');
+  sentinel.setAttribute('aria-hidden', 'true');
+  sentinel.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none;';
+  document.body.prepend(sentinel);
+  const stickyObserver = new IntersectionObserver(([entry]) => {
+    siteHeader.classList.toggle('is-stuck', !entry.isIntersecting);
+  });
+  stickyObserver.observe(sentinel);
+}
 
 // Modal de contato para os botões de ação
 const modal = document.getElementById('modal-contato');

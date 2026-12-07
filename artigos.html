@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artigos &amp; Insights — Felipe Grange</title>
+<meta name="description" content="Artigos, perfis executivos e análises sobre a trajetória de Felipe Grange, empreendedorismo brasileiro nos EUA e gestão de negócios.">
+<meta property="og:title" content="Artigos &amp; Insights — Felipe Grange">
+<meta property="og:description" content="Histórias reais, estratégias de negócios e visão de longo prazo no mercado norte-americano.">
+<meta property="og:url" content="https://felipegrange.com/artigos.html">
+<meta property="og:image" content="https://felipegrange.com/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="canonical" href="https://felipegrange.com/artigos.html">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link href="fonts/montserrat.css" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f0f;
+  --bg2:#161616;
+  --card:#121212;
+  --linha:#262626;
+  --ouro:#d4a94a;
+  --ouro2:#f0d791;
+  --ouro3:#a8812f;
+  --txt:#f2f2f2;
+  --sub:#bdbdbd;
+  --verde:#1fc157;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:56px 56px}
+main,footer{position:relative;z-index:1}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1100px,100% - 32px);margin:0 auto}
+
+/* HEADER / MENU */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:50;
+  container-type:scroll-state;
+  container-name:site-header;
+}
+.site-header-in{
+  background:rgba(13,13,13,.82);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid #ffffff12;
+  transition:background-color .25s,border-color .25s,box-shadow .25s;
+}
+@container site-header scroll-state(stuck: top){
+  .site-header-in{
+    background:rgba(11,11,11,.94);
+    border-bottom-color:#d4a94a44;
+    box-shadow:0 10px 30px #000a;
+  }
+}
+.site-header.is-stuck .site-header-in{
+  background:rgba(11,11,11,.94);
+  border-bottom-color:#d4a94a44;
+  box-shadow:0 10px 30px #000a;
+}
+.nav-bar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:66px;
+}
+.nav-brand{
+  display:inline-flex;
+  align-items:center;
+  flex-shrink:0;
+  text-decoration:none;
+}
+.nav-brand img{width:176px;height:auto}
+.nav-menu{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+.nav-list{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  list-style:none;
+}
+.nav-list a{
+  display:inline-flex;
+  align-items:center;
+  min-block-size:40px;
+  padding:6px 12px;
+  border-radius:999px;
+  font-size:.875rem;
+  font-weight:600;
+  color:#e4e4e4;
+  text-decoration:none;
+  transition:color .2s,background-color .2s;
+}
+.nav-list a:hover,
+.nav-list a[aria-current="page"]{
+  color:var(--ouro2);
+  background:#d4a94a1a;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:var(--verde);
+  color:#062b13;
+  font-weight:700;
+  font-size:1rem;
+  text-decoration:none;
+  padding:12px 24px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  font-family:inherit;
+  box-shadow:0 0 22px #1fc15740;
+  transition:transform .15s,box-shadow .15s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px #1fc15770}
+.btn.ouro{
+  background:linear-gradient(180deg,var(--ouro2),var(--ouro));
+  color:#1b1405;
+  box-shadow:0 0 22px #d4a94a40;
+}
+.btn.ouro:hover{box-shadow:0 0 32px #d4a94a75}
+.nav-cta{
+  font-size:.8125rem;
+  padding:9px 16px;
+  border-radius:999px;
+  white-space:nowrap;
+}
+.nav-toggle{
+  display:none;
+  align-items:center;
+  justify-content:center;
+  width:42px;
+  height:42px;
+  border-radius:10px;
+  border:1px solid #d4a94a55;
+  background:#ffffff08;
+  color:var(--ouro2);
+  cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--ouro2);background:#d4a94a18}
+:where(a:any-link,button):focus-visible{outline:2px solid var(--ouro2);outline-offset:3px}
+
+/* BLOG HERO */
+.blog-hero{
+  padding:64px 0 42px;
+  text-align:center;
+  background:radial-gradient(60% 80% at 50% 0%,#d4a94a24 0%,transparent 70%);
+}
+.selo{
+  display:inline-block;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:.9px;
+  text-transform:uppercase;
+  color:var(--ouro2);
+  border:1px solid #d4a94a55;
+  background:#d4a94a12;
+  border-radius:999px;
+  padding:4px 12px;
+  margin-bottom:14px;
+}
+.blog-hero h1{
+  font-size:clamp(2rem,4.5vw,3.1rem);
+  font-weight:700;
+  line-height:1.1;
+  text-wrap:balance;
+}
+.blog-hero h1 b{
+  font-weight:800;
+  background:linear-gradient(90deg,var(--ouro2),var(--ouro));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.blog-hero p{
+  color:var(--sub);
+  font-size:clamp(1rem,1.6vw,1.125rem);
+  max-width:62ch;
+  margin:14px auto 0;
+  text-wrap:pretty;
+}
+
+/* POST DESTAQUE */
+.post-card{
+  display:grid;
+  grid-template-columns:.82fr 1.18fr;
+  gap:36px;
+  align-items:center;
+  padding:34px 36px;
+  border-radius:22px;
+  background:radial-gradient(70% 90% at 15% 50%,#d4a94a22,transparent 70%),linear-gradient(180deg,#131313,#0b0b0b);
+  border:1px solid #ffffff14;
+  border-bottom:2px solid var(--ouro);
+  margin-bottom:32px;
+  transition:transform .2s,border-color .2s;
+}
+.post-card:hover{transform:translateY(-3px);border-color:var(--ouro)}
+.post-cover{
+  border-radius:16px;
+  overflow:hidden;
+  border:1px solid #d4a94a44;
+  box-shadow:0 20px 45px #000a;
+}
+.post-cover img{width:100%;height:auto;aspect-ratio:1080/1456;object-fit:cover}
+.post-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+  font-size:.8125rem;
+  color:var(--sub);
+  margin-bottom:10px;
+}
+.post-card h2{
+  font-size:clamp(1.45rem,2.6vw,2rem);
+  font-weight:700;
+  line-height:1.2;
+  margin-bottom:14px;
+  text-wrap:balance;
+}
+.post-card p{
+  color:#d6d6d6;
+  font-size:1rem;
+  margin-bottom:18px;
+  max-width:64ch;
+  text-wrap:pretty;
+}
+.post-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  list-style:none;
+  margin-bottom:22px;
+}
+.post-tags li{
+  font-size:.75rem;
+  font-weight:600;
+  color:#e4e4e4;
+  background:#ffffff09;
+  border:1px solid #ffffff17;
+  padding:5px 11px;
+  border-radius:999px;
+}
+
+/* MODAL DE CONTATO */
+dialog.modal{
+  margin:auto;
+  width:min(520px,calc(100% - 28px));
+  background:linear-gradient(180deg,#171717,#0e0e0e);
+  color:var(--txt);
+  border:1px solid #d4a94a66;
+  border-radius:22px;
+  padding:28px;
+  box-shadow:0 30px 80px #000e;
+}
+dialog.modal:modal{overscroll-behavior:contain}
+dialog.modal::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(5px);overflow:hidden;overscroll-behavior:contain}
+.modal-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
+.modal-top h3{font-size:1.375rem;font-weight:700}
+.modal-close{background:#ffffff10;border:1px solid #ffffff22;color:#fff;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+.modal-close:hover{border-color:var(--ouro);color:var(--ouro2)}
+.form-row{margin-bottom:14px;text-align:left}
+.form-row label{display:block;font-size:.78rem;font-weight:600;color:var(--ouro2);margin-bottom:5px}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:11px 13px;border-radius:8px;border:1px solid #ffffff24;background:#0a0a0a;color:var(--txt);font-family:inherit;font-size:.9rem}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--ouro)}
+.modal .btn{width:100%;margin-top:6px;padding:14px}
+
+footer{margin-top:80px;border-top:1px solid #d4a94a55;padding:36px 16px 44px;text-align:center;color:#a9a9a9;font-size:.8125rem}
+footer .logo-footer{width:230px;margin:0 auto 14px}
+footer a{color:var(--ouro2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.social-footer{display:flex;justify-content:center;margin:14px 0}
+.social-link{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;border:1px solid #d4a94a55;background:#d4a94a12;color:var(--ouro2);font-weight:600;font-size:.85rem;text-decoration:none;transition:border-color .2s,background .2s,transform .15s}
+.social-link:hover{border-color:var(--ouro);background:#d4a94a24;transform:translateY(-2px);text-decoration:none}
+
+@media (max-width:860px){
+  .nav-bar{position:relative}
+  .nav-toggle{display:inline-flex}
+  .nav-menu{
+    display:none;
+    position:absolute;
+    top:calc(100% + 8px);
+    left:0;
+    right:0;
+    flex-direction:column;
+    align-items:stretch;
+    gap:10px;
+    padding:16px;
+    border-radius:16px;
+    background:#121212f7;
+    border:1px solid #d4a94a44;
+    box-shadow:0 20px 48px #000d;
+    backdrop-filter:blur(12px);
+  }
+  .nav-menu.is-open{display:flex}
+  .nav-list{flex-direction:column;align-items:stretch;gap:4px}
+  .nav-list a{width:100%;padding:10px 14px}
+  .nav-cta{width:100%}
+  .post-card{grid-template-columns:1fr;padding:24px 20px}
+  .post-cover{max-width:340px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+  </symbol>
+</svg>
+
+<header class="site-header">
+  <div class="site-header-in">
+    <div class="wrap nav-bar">
+      <a class="nav-brand" href="index.html#home" aria-label="Felipe Grange — Início">
+        <img src="img/logo.svg" alt="Felipe Grange" width="176" height="31">
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" x2="21" y1="6" y2="6"></line>
+          <line x1="3" x2="21" y1="12" y2="12"></line>
+          <line x1="3" x2="21" y1="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <nav aria-label="Principal">
+          <ul class="nav-list">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#negocios">Negócios</a></li>
+            <li><a href="index.html#investimentos">Investimentos</a></li>
+            <li><a href="index.html#trajetoria">Trajetória</a></li>
+            <li><a href="index.html#ecossistema">Ecossistema</a></li>
+            <li><a href="artigos.html" aria-current="page">Artigos</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="btn ouro nav-cta" data-assunto="Contato Executivo — Felipe Grange">Contato</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="blog-hero">
+    <div class="wrap">
+      <span class="selo">Blog &amp; Editorial</span>
+      <h1>Artigos &amp; <b>Insights</b></h1>
+      <p>Histórias reais, bastidores operacionais e análises sobre empreendedorismo, investimentos e construção de negócios sólidos nos Estados Unidos.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Artigos publicados">
+    <article class="post-card">
+      <div class="post-cover">
+        <a href="artigo-trajetoria-felipe-grange.html">
+          <img src="img/ceo-magazine.webp" alt="Capa da CEO Magazine — Edição Especial Estados Unidos com Felipe Grange" width="1080" height="1456" fetchpriority="high">
+        </a>
+      </div>
+      <div>
+        <span class="selo">Artigo 1 · Perfil Executivo &amp; Trajetória</span>
+        <div class="post-meta">
+          <span>Por Editorial Felipe Grange</span>
+          <span>·</span>
+          <span>Leitura de 6 min</span>
+        </div>
+        <h2><a href="artigo-trajetoria-felipe-grange.html" style="text-decoration:none">Da chegada aos EUA com US$ 400 a um faturamento anual de US$ 4 milhões: a trajetória do empresário Felipe Grange</a></h2>
+        <p>Órfão ainda jovem no interior de São Paulo, Felipe Grange abandonou a faculdade de Direito no Brasil, dormiu dentro do próprio carro na Califórnia para poupar capital e hoje lidera um ecossistema empresarial que gera mais de 50 empregos nos Estados Unidos.</p>
+        <ul class="post-tags">
+          <li>Felipe Grange</li>
+          <li>Empreendedorismo nos EUA</li>
+          <li>Grange Homes</li>
+          <li>Grange Premier Transports</li>
+        </ul>
+        <a class="btn ouro" href="artigo-trajetoria-felipe-grange.html">Ler artigo completo</a>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <div class="post-cover">
+        <a href="artigo-tese-gestao-verticalizacao.html">
+          <img src="img/felipe-avatar.webp" alt="Felipe Grange — Método de Gestão e Verticalização nos EUA" width="440" height="440" style="aspect-ratio:1/1" loading="lazy">
+        </a>
+      </div>
+      <div>
+        <span class="selo">Artigo 2 · Método de Gestão &amp; Visão Empresarial</span>
+        <div class="post-meta">
+          <span>Por Editorial Felipe Grange</span>
+          <span>·</span>
+          <span>Leitura de 6 min</span>
+        </div>
+        <h2><a href="artigo-tese-gestao-verticalizacao.html" style="text-decoration:none">"Não use real para tampar buraco em dólar": a tese de gestão do empresário Felipe Grange para escalar negócios nos EUA</a></h2>
+        <p>À frente de quatro operações consolidadas nos Estados Unidos e preparando a expansão para o e-commerce na Amazon, Felipe Grange analisa os erros financeiros de quem tenta empreender no exterior e detalha seu método de verticalização operacional.</p>
+        <ul class="post-tags">
+          <li>Felipe Grange</li>
+          <li>Como Empreender nos EUA</li>
+          <li>Verticalização</li>
+          <li>FG Auto &amp; Truck Center</li>
+        </ul>
+        <a class="btn ouro" href="artigo-tese-gestao-verticalizacao.html">Ler artigo completo</a>
+      </div>
+    </article>
+
+    <article class="post-card">
+      <div class="post-cover">
+        <a href="artigo-expansao-2027-investimentos.html">
+          <img src="img/grange-transports.webp" alt="Grange Premier Transports — Expansão 2027 e Investimentos nos EUA" width="264" height="244" style="aspect-ratio:264/244" loading="lazy">
+        </a>
+      </div>
+      <div>
+        <span class="selo">Artigo 3 · Expansão 2027, Novos Contratos &amp; Investimentos</span>
+        <div class="post-meta">
+          <span>Por Editorial Felipe Grange</span>
+          <span>·</span>
+          <span>Leitura de 6 min</span>
+        </div>
+        <h2><a href="artigo-expansao-2027-investimentos.html" style="text-decoration:none">Com contratos para 240 lojas no Sul da Flórida e meta de 100 agregados, Felipe Grange acelera plano de expansão e abre frentes para investidores nos EUA</a></h2>
+        <p>Empresário projeta crescimento robusto até 2027 com novos projetos no setor automotivo, e-commerce na Amazon US, limpeza pós-obra de grandes redes e missões empresariais para importação direta da China.</p>
+        <ul class="post-tags">
+          <li>Felipe Grange</li>
+          <li>Investimentos nos EUA</li>
+          <li>Amazon US</li>
+          <li>Expansão 2027</li>
+        </ul>
+        <a class="btn ouro" href="artigo-expansao-2027-investimentos.html">Ler artigo completo</a>
+      </div>
+    </article>
+  </section>
+</main>
+
+<dialog class="modal" id="modal-contato" closedby="any" aria-labelledby="modal-titulo">
+  <div class="modal-top">
+    <div>
+      <span class="selo" style="margin-bottom:6px">Atendimento Executivo</span>
+      <h3 id="modal-titulo">Falar com o Grupo Felipe Grange</h3>
+    </div>
+    <button type="button" class="modal-close" id="fechar-modal" aria-label="Fechar janela">×</button>
+  </div>
+  <form id="form-contato">
+    <div class="form-row">
+      <label for="c-nome">Seu nome</label>
+      <input type="text" id="c-nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" autofocus required>
+    </div>
+    <div class="form-row">
+      <label for="c-empresa">Negócio ou assunto de interesse</label>
+      <select id="c-empresa" name="assunto">
+        <option value="Investimentos e Parcerias nos EUA">Investimentos e Parcerias nos EUA</option>
+        <option value="Grange Homes — Property Management">Grange Homes — Property Management</option>
+        <option value="Kelly's Cleaning Pro — Commercial &amp; Residential">Kelly's Cleaning Pro — Commercial &amp; Residential</option>
+        <option value="Grange Premier Transports — Transporte de Veículos">Grange Premier Transports — Transporte de Veículos</option>
+        <option value="FG Auto &amp; Truck Center — Serviços Automotivos">FG Auto &amp; Truck Center — Serviços Automotivos</option>
+        <option value="Contato Executivo — Felipe Grange">Contato Executivo — Felipe Grange</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="c-msg">Mensagem</label>
+      <textarea id="c-msg" name="mensagem" rows="3" placeholder="Como podemos ajudar você ou sua empresa nos Estados Unidos?" required></textarea>
+    </div>
+    <button type="submit" class="btn ouro">Continuar Atendimento</button>
+  </form>
+</dialog>
+
+<footer>
+  <img class="logo-footer" src="img/logo.svg" alt="Felipe Grange" width="230" height="41" loading="lazy">
+  <div><b>Felipe Grange</b> · Empresário, Investidor e Gerador de Oportunidades</div>
+  <div style="margin-top:4px">Grange Homes · Kelly's Cleaning Pro · Grange Premier Transports · FG Auto &amp; Truck Center</div>
+  <div style="margin-top:4px">Operações e Negócios nos Estados Unidos (USA)</div>
+  <div class="social-footer">
+    <a class="social-link" href="https://www.instagram.com/felipegrange/" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+      @felipegrange no Instagram
+    </a>
+  </div>
+  <div style="margin-top:10px">© <span id="ano">2026</span> Felipe Grange. Todos os direitos reservados.</div>
+</footer>
+
+<script>
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('nav-menu');
+if (navToggle && navMenu) {
+  const closeNav = () => {
+    navMenu.classList.remove('is-open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Abrir menu');
+  };
+  navToggle.addEventListener('click', () => {
+    const isOpen = navMenu.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+    navToggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+  });
+  navMenu.querySelectorAll('a, button').forEach(item => item.addEventListener('click', closeNav));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  document.addEventListener('click', e => {
+    if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) closeNav();
+  });
+}
+
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader && !CSS.supports('container-type: scroll-state')) {
+  const sentinel = document.createElement('div');
+  sentinel.setAttribute('aria-hidden', 'true');
+  sentinel.style.cssText = 'position:absolute;top:0;left:0;width:1px;height:1px;pointer-events:none;';
+  document.body.prepend(sentinel);
+  const stickyObserver = new IntersectionObserver(([entry]) => {
+    siteHeader.classList.toggle('is-stuck', !entry.isIntersecting);
+  });
+  stickyObserver.observe(sentinel);
+}
+
+const modal = document.getElementById('modal-contato');
+const selectAssunto = document.getElementById('c-empresa');
+document.querySelectorAll('[data-assunto]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const assunto = btn.getAttribute('data-assunto');
+    if (assunto && selectAssunto) {
+      for (const opt of selectAssunto.options) {
+        if (opt.value === assunto) {
+          selectAssunto.value = assunto;
+          break;
+        }
+      }
+    }
+    modal.showModal();
+  });
+});
+document.getElementById('fechar-modal').addEventListener('click', () => modal.close());
+if (!('closedBy' in HTMLDialogElement.prototype)) {
+  const outside = (e, dialog) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  modal.addEventListener('pointerdown', e => { pressedOutside = outside(e, modal); });
+  modal.addEventListener('pointerup', e => { if (pressedOutside && outside(e, modal)) modal.close(); });
+}
+document.getElementById('form-contato').addEventListener('submit', e => {
+  e.preventDefault();
+  const nome = document.getElementById('c-nome').value.trim();
+  const assunto = selectAssunto.value;
+  const msg = document.getElementById('c-msg').value.trim();
+  const texto = encodeURIComponent(`Olá! Meu nome é ${nome}.\nAssunto: ${assunto}\n\n${msg}`);
+  modal.close();
+  window.location.href = `mailto:contato@felipegrange.com.br?subject=${encodeURIComponent(assunto + ' — ' + nome)}&body=${texto}`;
+});
+</script>
+</body>
+</html>
